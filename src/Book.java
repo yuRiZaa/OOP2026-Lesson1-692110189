@@ -9,10 +9,16 @@ public class Book {
 
     // TODO 2: void printInfo()      prints exactly: Java Basics by Suda (2024)
     void printInfo(){
-        System.out.println(title + "by" + author + " " + year);
+        System.out.println(title + " by " + author + " " + "(" + year + ")");
     }
     // TODO 3: boolean isAvailable() returns available
+    boolean isAvailable(){
+        return true;
+    }
     // TODO 4: void borrow()         sets available to false
+    void borrow(){
+
+    }
     // TODO 5: void returnBook()     sets available to true
 
     // ===== Part B - Lesson 2 (Task 4) =====
