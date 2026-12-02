@@ -84,12 +84,12 @@ Done 2 of 6 tasks
 
 Tick a box when the task is `DONE`.
 
-- [ ] Task 1 — Hello
-- [ ] Task 2 — Book
-- [ ] Task 3 — Product
-- [ ] Task 4 — Constructors
-- [ ] Task 5 — Shop
-- [ ] Task 6 — Main
+- [x] Task 1 — Hello
+- [x] Task 2 — Book
+- [x] Task 3 — Product
+- [x] Task 4 — Constructors
+- [x] Task 5 — Shop
+- [x] Task 6 — Main
 
 ---
 
